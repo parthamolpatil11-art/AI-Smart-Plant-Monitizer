@@ -33,25 +33,25 @@ PLANTS = {
         "type": "Herb",
         "description": "Fresh aromatic herb"
     },
-    "Money Plant": {
+    "Mango Plant": {
         "moisture": 50,
         "temperature": 28.0,
         "humidity": 65,
-        "type": "Indoor foliage",
-        "description": "Popular indoor ornamental plant"
+        "type": "Fruit Plant",
+        "description": "Popular garden fruit plant"
     },
     "Lychee": {
         "moisture": 46,
         "temperature": 28.0,
         "humidity": 65,
-        "type": "Fruit plant",
+        "type": "Fruit Plant    ",
         "description": "Tropical fruit plant"
     },
     "Carambola": {
         "moisture": 44,
         "temperature": 28.0,
         "humidity": 65,
-        "type": "Fruit plant",
+        "type": "Fruit Plant",
         "description": "Star fruit plant"
     }
 }
@@ -692,7 +692,7 @@ elif section == "Sensor Control":
         "Assigned Plant / Purpose": [
             "Tulsi",
             "Mint",
-            "Money Plant",
+            "Mango Plant",
             "Lychee",
             "Carambola",
             "Shared air temperature and humidity"
